@@ -1,0 +1,3 @@
+javac -cp ".;C:\Users\anu\workspace\Java\DataSer\javax.json-1.0.jar;" EmployeeJSONReader.java
+
+java -cp ".;C:\Users\anu\workspace\Java\DataSer\javax.json-1.0.jar;" EmployeeJSONReader
